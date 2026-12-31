@@ -1,0 +1,9 @@
+* text=auto
+*.html text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+/index.html linguist-generated=true -diff
+*.png binary
+*.jpg binary
+*.woff2 binary
